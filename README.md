@@ -1,9 +1,9 @@
 # KOPDES: Koperasi Dekene Sekolah
 
-Aplikasi web sederhana untuk mengelola koperasi sekolah: stok barang, kasir pembelian, pemindahan stok, dan laporan keuangan. Dibuat sebagai tugas mata kuliah **[isi nama mata kuliah]** dengan bantuan AI.
+Aplikasi web sederhana untuk mengelola koperasi sekolah: stok barang, kasir pembelian, pemindahan stok, dan laporan keuangan. Dibuat sebagai tugas mata kuliah **[aplikasi komputer manajemen]** dengan bantuan AI.
 
-- **Pengembang:** [isi nama] ([isi NIM])
-- **Dosen pengampu:** [isi nama dosen]
+- **Pengembang:** [Muhammad Nazzar] ([2530109045])
+- **Dosen pengampu:** [Kukuh Rokhman Hidayat, M.Pd]
 - **Demo online:** [isi alamat GitHub Pages, contoh: https://namaakun.github.io/nama-repository/]
 
 > Semua data dalam aplikasi adalah data fiktif untuk keperluan tugas.
