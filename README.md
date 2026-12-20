@@ -4,7 +4,7 @@ Aplikasi web sederhana untuk mengelola koperasi sekolah: stok barang, kasir pemb
 
 - **Pengembang:** [Muhammad Nazzar] ([2530109045])
 - **Dosen pengampu:** [Kukuh Rokhman Hidayat, M.Pd]
-- **Demo online:** [isi alamat GitHub Pages, contoh: https://namaakun.github.io/nama-repository/]
+- **Demo online:** [https://nanizar1709-cell.github.io/kopdes-sekolah-real/]
 
 > Semua data dalam aplikasi adalah data fiktif untuk keperluan tugas.
 
